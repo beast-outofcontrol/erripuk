@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Restaurant</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header / Navigation -->
+  <header class="header">
+    <div class="container nav">
+      <div class="logo">My Restaurant</div>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="#contact" class="btn-nav">Book Table</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <div class="container hero-content">
+      <div class="hero-text">
+        <h1>Delicious Food, Cozy Place</h1>
+        <p>Welcome to My Restaurant – serving fresh, tasty dishes every day.</p>
+        <a href="#menu" class="btn-primary">View Menu</a>
+        <a href="#contact" class="btn-outline">Book a Table</a>
+      </div>
+      <div class="hero-image">
+        <div class="hero-card">Today’s Special<br><span>Chef’s Choice Platter</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section">
+    <div class="container two-col">
+      <div>
+        <h2>About Us</h2>
+        <p>My Restaurant is a family-friendly place offering a mix of classic and modern dishes.</p>
+        <p>We focus on fresh ingredients, warm service, and a comfortable atmosphere.</p>
+      </div>
+      <div class="card">
+        <h3>Opening Hours</h3>
+        <p>Mon – Fri: 11:00 AM – 10:00 PM</p>
+        <p>Sat – Sun: 10:00 AM – 11:00 PM</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu -->
+  <section id="menu" class="section section-alt">
+    <div class="container">
+      <h2 class="center">Our Menu</h2>
+      <p class="center subtext">Some of our popular dishes.</p>
+      <div class="menu-grid">
+        <div class="menu-item">
+          <h3>Margherita Pizza</h3>
+          <p>Classic cheese pizza with fresh basil.</p>
+          <span class="price">₹299</span>
+        </div>
+        <div class="menu-item">
+          <h3>Veg Burger</h3>
+          <p>Crispy patty with lettuce and special sauce.</p>
+          <span class="price">₹199</span>
+        </div>
+        <div class="menu-item">
+          <h3>Paneer Tikka</h3>
+          <p>Smoky grilled paneer with spices.</p>
+          <span class="price">₹249</span>
+        </div>
+        <div class="menu-item">
+          <h3>Chicken Biryani</h3>
+          <p>Fragrant rice with tender chicken pieces.</p>
+          <span class="price">₹349</span>
+        </div>
+        <div class="menu-item">
+          <h3>Pasta Alfredo</h3>
+          <p>Creamy white sauce pasta with herbs.</p>
+          <span class="price">₹279</span>
+        </div>
+        <div class="menu-item">
+          <h3>Brownie with Ice Cream</h3>
+          <p>Warm chocolate brownie with vanilla scoop.</p>
+          <span class="price">₹179</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery" class="section">
+    <div class="container">
+      <h2 class="center">Gallery</h2>
+      <p class="center subtext">A glimpse of our food and ambience.</p>
+      <div class="gallery-grid">
+        <div class="gallery-item">Dish Photo 1</div>
+        <div class="gallery-item">Dish Photo 2</div>
+        <div class="gallery-item">Interior 1</div>
+        <div class="gallery-item">Interior 2</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / Reservation -->
+  <section id="contact" class="section section-alt">
+    <div class="container two-col">
+      <div>
+        <h2>Contact & Location</h2>
+        <p>Address: 123 Main Street, Your City</p>
+        <p>Phone: <a href="tel:+911234567890">+91 12345 67890</a></p>
+        <p>Email: info@myrestaurant.com</p>
+        <p>Follow us on Instagram and Facebook for offers.</p>
+      </div>
+      <div class="card">
+        <h3>Book a Table</h3>
+        <form>
+          <label>Name</label>
+          <input type="text" placeholder="Your name" required>
+          <label>Phone</label>
+          <input type="tel" placeholder="Your phone" required>
+          <label>Date</label>
+          <input type="date" required>
+          <label>Time</label>
+          <input type="time" required>
+          <label>Guests</label>
+          <input type="number" min="1" max="20" value="2">
+          <button type="submit" class="btn-primary full">Send Request</button>
+        </form>
+        <p class="form-note">Form is for display; connect to WhatsApp or email later.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>© 2025 My Restaurant. All rights reserved.</p>
+      <p>Designed with HTML & CSS.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
